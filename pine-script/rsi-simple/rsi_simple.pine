@@ -1,0 +1,13 @@
+//@version=5
+indicator("RSI with two levels")
+length = input.int(14, "RSI length", minval = 2)
+high = input.int(70, "High level")
+low = input.int(30, "Low level")
+
+r = ta.rsi(close, length)
+plot(r, "RSI", color = color.orange)
+hline(high, "High")
+hline(low, "Low")
+
+back = ta.crossover(r, low)
+plotshape(back, "Back above the low level", shape.triangleup, location.bottom, color.green)

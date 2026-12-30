@@ -1,0 +1,15 @@
+//@version=5
+indicator("EMA cross", overlay = true)
+fast = input.int(20, "Fast length", minval = 1)
+slow = input.int(50, "Slow length", minval = 2)
+
+f = ta.ema(close, fast)
+s = ta.ema(close, slow)
+
+plot(f, "Fast", color = color.orange)
+plot(s, "Slow", color = color.gray)
+
+up = ta.crossover(f, s)
+down = ta.crossunder(f, s)
+plotshape(up, "Up", shape.triangleup, location.belowbar, color.green)
+plotshape(down, "Down", shape.triangledown, location.abovebar, color.red)

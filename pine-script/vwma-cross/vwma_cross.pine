@@ -1,0 +1,14 @@
+//@version=5
+indicator("Price average against volume average", overlay = true)
+length = input.int(30, "Length", minval = 2)
+
+plain = ta.sma(close, length)
+heavy = ta.vwma(close, length)
+
+plot(plain, "Average", color = color.gray)
+plot(heavy, "Average weighted by volume", color = color.orange)
+
+up = ta.crossover(heavy, plain)
+down = ta.crossunder(heavy, plain)
+plotshape(up, "Volume supports the rise", shape.triangleup, location.belowbar, color.green)
+plotshape(down, "Volume supports the fall", shape.triangledown, location.abovebar, color.red)

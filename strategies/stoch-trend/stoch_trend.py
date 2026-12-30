@@ -1,0 +1,21 @@
+indicator("Stochastic in the direction of the trend", overlay=False)
+length = input("Stochastic length", 14, min=3)
+trend = input("Trend length", 100, min=20)
+
+lo = ta.lowest(df.low, length)
+hi = ta.highest(df.high, length)
+k = ta.sma(100 * (df.close - lo) / (hi - lo).replace(0, np.nan), 3)
+d = ta.sma(k, 3)
+up = df.close > ta.sma(df.close, trend)
+
+buy = up & (d < 30) & ta.crossover(k, d)
+sell = (d > 70) & ta.crossunder(k, d)
+
+plot(buy.astype(float), "Buy signal", color="#22a67c", hidden=True)
+plot(sell.astype(float), "Sell signal", color="#F0566A", hidden=True)
+plot(k, "K", color="#C99A54")
+plot(d, "D", color="#8b8f98")
+hline(80)
+hline(20)
+marker(buy, "B", position="below", shape="arrowUp")
+marker(sell, "S", position="above", shape="arrowDown")

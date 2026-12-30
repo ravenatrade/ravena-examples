@@ -1,0 +1,16 @@
+indicator("Back to the average after an extreme", overlay=False)
+length = input("Length", 50, min=10)
+far = input("Extreme from", 2.0, min=0.5)
+
+z = (df.close - ta.sma(df.close, length)) / ta.stdev(df.close, length)
+buy = ta.crossover(z, -far)
+sell = ta.crossover(z, 0)
+
+plot(buy.astype(float), "Buy signal", color="#22a67c", hidden=True)
+plot(sell.astype(float), "Sell signal", color="#F0566A", hidden=True)
+plot(z, "Distance in standard deviations", color="#C99A54")
+hline(far)
+hline(0, "Average")
+hline(-far)
+marker(buy, "B", position="below", shape="arrowUp")
+marker(sell, "S", position="above", shape="arrowDown")
