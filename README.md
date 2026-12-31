@@ -8,6 +8,10 @@ Explore how a trading rule behaves on a chart. Each example includes source code
 
 No account needed for the two tests above. The scripts below run without an account too: open one and press Run. An account is needed only to save or change the code. Python examples use RAVENA's chart functions and won't run directly with a standard Python interpreter.
 
+### Featured research · Do Bitcoin liquidity sweeps lead back to value?
+
+We found 23 matched cases in 51,840 candles. The estimated difference includes zero. [Explore the evidence and run the Python exercise](research/01-liquidity-sweeps/) · [Test another coin](https://ravena.trade/research/sweep-return-to-value?utm_source=github&utm_campaign=sweep01)
+
 [![RAVENA workspace tour featuring AI Desk, Scalp, market overview, Elliott waves, charts and Indicator Lab](assets/ravena.gif)](https://ravena.trade/try?idea=rsi&run=1&utm_source=github&utm_medium=demo&utm_campaign=first_test)
 
 ## Your first experiment
