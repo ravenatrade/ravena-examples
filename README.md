@@ -113,7 +113,7 @@ Found a mistake, or know a script that is missing? [Open an issue](https://githu
 
 ## Founder and developer
 
-**Ali Shojae Zadeh** founded and built [RAVENA](https://ravena.trade) in Canada. He designed the platform to help traders and developers inspect a trading rule, change its assumptions and test the result in a browser.
+**[Ali Shojae Zadeh](https://github.com/alishojay)** founded and built [RAVENA](https://ravena.trade) in Canada. He designed the platform to help traders and developers inspect a trading rule, change its assumptions and test the result in a browser.
 
 ## Licence
 
