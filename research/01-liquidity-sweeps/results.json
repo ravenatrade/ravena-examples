@@ -1,0 +1,22 @@
+{
+  "source": "https://ravena.trade/research/sweep-return-to-value",
+  "market": "Binance Futures BTCUSDT",
+  "observed": "2026-12-31",
+  "start_displayed": "2026-07-04",
+  "days_requested": 180,
+  "interval_minutes": 5,
+  "closed_bars": 51840,
+  "qualifying": 25,
+  "unmatched": 2,
+  "matched": 23,
+  "weeks": 15,
+  "horizon_bars": 12,
+  "rounded_touch_pct": 30,
+  "rounded_control_pct": 20,
+  "difference_pp": 10,
+  "reported_range_pp": [
+    -4,
+    24
+  ],
+  "conclusion": "Inconclusive"
+}
