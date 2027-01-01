@@ -1,0 +1,12 @@
+label,event,count,total
+nearVW,touch,55,107
+farVW,touch,75,181
+untouched,touch,62,194
+dense,absolute_move,105,153
+thin,absolute_move,76,112
+reject,touch,5,10
+hold,touch,1,9
+red,touch,1,3
+green,touch,4,7
+legs,touch,5,10
+other,touch,125,278
