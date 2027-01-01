@@ -8,6 +8,14 @@ Explore how a trading rule behaves on a chart. Each example includes source code
 
 No account needed for the two tests above. The scripts below run without an account too: open one and press Run. An account is needed only to save or change the code. Python examples use RAVENA's chart functions and won't run directly with a standard Python interpreter.
 
+### Volume Profile · Three studies from RAVENA
+
+Does price return to value after a failed break of yesterday’s high? Each article includes the original RAVENA output and a way to rerun the experiment.
+
+1. [Bitcoin: How 79 breaks became 23 matched sweeps](research/volume-profile/btc/)
+2. [Ethereum: The reversal hidden inside a 28% return rate](research/volume-profile/eth/)
+3. [Solana: The ten-minute trap](research/volume-profile/sol/)
+
 ### RSI vs MACD on BTC and ETH
 
 [Read the four-hour comparison and rerun both tests in RAVENA](research/02-rsi-vs-macd/). MACD lost less on both assets but had a deeper drawdown on ETH.
