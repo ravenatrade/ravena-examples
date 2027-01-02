@@ -21,3 +21,5 @@ For the main comparison, match within asset, interval, direction, distance band 
 ## What a wick cannot tell us
 
 OHLC bars locate candidate levels. They cannot reveal resting orders, hidden stops, liquidations or intent. A separate order-book study would require snapshots recorded before the move. Spot, POC and post-sweep reversals belong in separate follow-ups.
+
+[Read the BTC feasibility result](pilot.md) · [Open the script in RAVENA](https://ravena.trade/open/github/ravenatrade/ravena-examples?file=research/liquidity-magnet/strategy.py)
