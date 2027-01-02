@@ -8,6 +8,10 @@ Explore how a trading rule behaves on a chart. Each example includes source code
 
 No account needed for the two tests above. The scripts below run without an account too: open one and press Run. An account is needed only to save or change the code. Python examples use RAVENA's chart functions and won't run directly with a standard Python interpreter.
 
+### [Wyckoff & old-school breakouts · 23 wins and still down?](research/wyckoff-clock/)
+
+Three futures markets, 30,000 hourly bars. See why a SOL reclaim won more than half the time and still lost on average. [Run in RAVENA](https://ravena.trade/open/github/ravenatrade/ravena-examples?file=research/wyckoff-clock/strategy.py) · [Results](research/wyckoff-clock/results.csv)
+
 ### [Volume Profile III · Is Bitcoin’s point of control a price magnet?](research/profile-mirror/)
 
 In 829 twelve-hour windows, Bitcoin touched the estimated POC first 215 times. An equally distant mirror level came first 273 times. [Run the mirror test in RAVENA](https://ravena.trade/open/github/ravenatrade/ravena-examples?file=research/profile-mirror/strategy.py) · [Inspect the counts](research/profile-mirror/counts.csv)
